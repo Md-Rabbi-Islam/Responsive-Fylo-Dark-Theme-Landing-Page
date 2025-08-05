@@ -1,0 +1,251 @@
+@media screen and (max-width:1440px) {
+    .fylo-containerr{
+        max-width: 100%;
+    }
+    .padding-same{
+        padding: 0 8rem;
+    }
+    .quotes{
+        left: 7.4rem;
+    }
+    .footer-section{
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }   
+}
+
+@media screen and (max-width:1200px) {
+    .first-content{
+        gap: 3rem;
+        padding:0 7rem;
+    }
+    .padding-same{
+        padding: 0 6rem;
+    }
+    .quotes{
+        left: 5.4rem
+    }
+    .testimonial-text{
+        font-size: 14px;
+    }
+    .footer-section{
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+    .location-text,.phone-email-text,
+    .footer-menu ul li a{
+        font-size:14px;
+    }
+    .location-text,.phone,
+    .email.footer-menu{
+        gap: 10px;
+    }
+    .ft-ds-flex{
+        gap: 2rem;
+    }
+    .location-text{
+        width: 100%;
+    }
+    .social-link{
+        gap: 10px;
+    }
+    .footer-menu{
+        gap: 2rem;
+    }
+    .footer-first{
+        flex-basis: 60%;
+    }
+    .footer-second{
+        flex-basis: 40%;
+    }
+    .early-email-text{
+        width: 750px;
+    }
+}
+
+@media screen and (max-width:900px) {
+    .header{
+        margin-bottom: 0;
+    }
+    .intro-section{
+        padding: 2.5rem;
+        background-image: url(./images/bg-curvy-mobile.svg);
+        background-position:bottom center;
+    }
+    .intro-articel{
+        margin-top: 2rem
+    }
+    .intro-title,.second-articel-title{
+        width: 100%;
+        font-size: 30px;
+        line-height: 35px;
+    }
+    .intro-text{
+        width: 100%;
+        font-size: 14px;
+    }
+    .first-content,.second-content{
+        grid-template-columns: 1fr;
+        padding: 0 2.5rem;
+    }
+    .first-content{
+        padding-top: 7rem;
+        gap: 6rem;
+    }
+    .early-email-text{
+        width: 90%;
+        padding: 2rem 2rem 4rem 2rem;
+    }
+    .early-title{
+        font-size: 20px;    
+    }
+    .early-text{
+        padding: 0;
+    }
+    #email,.early-btn{
+        padding: 10px 1rem;
+    }
+    .content-testimonials{
+        padding:0 4.5rem;
+    }
+    .testimonials-container{
+        grid-template-columns: 1fr;
+    }
+    .quotes{
+        left:3.8rem ;
+    }
+    .input-btn{
+        flex-direction: column;
+    }
+    .footer-section{
+        padding:15rem 2.5rem 5rem 2.5rem;
+
+    }
+    .footer{
+        flex-direction: column;
+        justify-content: unset;
+    }
+    .ft-ds-flex{
+        flex-direction: column;
+    }
+    .footer-menu{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .social-link{
+        align-self: center;
+        padding-bottom: 2rem;
+    }  
+}
+
+@media screen and (max-width:426px) {
+    .text{
+        font-size: 14px;
+    }
+    .title{
+        font-size: 20px;
+    }
+    .intro-section,.first-content,.second-content{
+        padding:0 1.5rem;
+    }
+    .logo{
+        height: 20px;
+        width:60px;
+    }
+    .intro-section{
+        padding-top: 2rem;
+    }
+    .intro-title{
+        line-height: 1.8rem;
+        margin: 1.5rem 0;
+    }
+    .intro-text{
+        margin-bottom: 1.5rem;
+        font-size: 12.5px;
+        line-height: 1.3rem;
+    }
+    .btn{
+        padding: 10px 40px;
+    }
+    .header-menu ul{
+        gap:10px;
+    }
+    .first-content{
+        gap: 5rem;
+        padding-top: 6rem;
+    }
+    .content-icon{
+        height: 45px;
+        width: 50px;
+    }
+    .security-icon{
+        height: 50px;
+    }
+    .content-title{
+        font-size: 19px;
+        margin-bottom: 13px;
+    }
+    .second-articel-title{
+        font-size: 16px;
+    }
+    .articel-text{
+        font-size:13.5px;
+        line-height: 1.3rem;
+    }
+    .articel-link{
+        width:150px;
+    } 
+    .content-testimonials{
+        padding:0 2.4rem;
+    }
+    .quotes{
+        left: 1.8rem;
+    }
+    .testimonial{
+        padding:1.2rem;
+    }
+    .testimonial-text{
+        font-size: 12px;
+        line-height: 1.2rem;
+        font-weight: 300;
+    }
+    .profile{
+        gap: 10px;
+    }
+    .profile-name{
+        font-size: 13px;
+        font-weight: var(--fwRegular);
+    }
+    .info{
+        font-weight:300;
+        margin-top: 2px;
+    }
+    .footer-section{
+        padding:15rem 2rem 5rem 2rem;
+    }
+    .footer-logo{
+        height: 100%;
+        width: 150px;
+    }
+    .early-email-text{
+        padding:1.5rem 1.5rem 2.5rem 1.5rem ;
+        top: -12rem;
+    }
+    .early-text{
+        font-size: 13.5px;
+    }
+    .btn,#email{
+        font-size: 14px;
+        font-weight:var(--fwBold);
+    }
+    .error-text{
+        font-size: 10px;
+    }
+    .attribution{
+        line-height: 1rem;
+    }
+    .attribution,.attribution a {
+        font-size: 10px;
+        font-weight: 300;
+    }
+}
